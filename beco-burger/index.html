@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Beco Burger</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+   
+    <header>
+
+        <div class="logo">
+            <h1>Beco Burger</h1>
+        </div>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#menu">Menu</a>
+            <a href="#cart">Cart</a>
+            <a href="#checkout">Checkout</a>
+        </nav>
+
+    </header>
+
+    <main>
+
+        
+        <section id="home" class="hero">
+
+            <h2>Burger Lezat dengan Layanan Cepat</h2>
+
+            <p>
+                Nikmati layanan pickup, delivery,
+                dan dine in terbaik dari Beco Burger.
+            </p>
+
+            <button onclick="scrollToMenu()">
+                Pesan Sekarang
+            </button>
+
+        </section>
+
+        
+        <section class="filter-section">
+
+            <h2>Filter Menu</h2>
+
+            <div class="filter-buttons">
+
+                <button onclick="filterMenu('all')">
+                    Semua
+                </button>
+
+                <button onclick="filterMenu('makanan')">
+                    Makanan
+                </button>
+
+                <button onclick="filterMenu('minuman')">
+                    Minuman
+                </button>
+
+            </div>
+
+        </section>
+
+        
+        <section id="menu">
+
+            <h2>Daftar Menu</h2>
+
+            <div class="menu-container" id="menuContainer"></div>
+
+        </section>
+
+        
+        <section id="cart">
+
+            <h2>Keranjang Belanja</h2>
+
+            <table>
+
+                <thead>
+
+                    <tr>
+                        <th>Menu</th>
+                        <th>Harga</th>
+                        <th>Qty</th>
+                        <th>Total</th>
+                        <th>Aksi</th>
+                    </tr>
+
+                </thead>
+
+                <tbody id="cartBody">
+
+                    <tr>
+                        <td colspan="5">
+                            Keranjang masih kosong
+                        </td>
+                    </tr>
+
+                </tbody>
+
+            </table>
+
+            <div class="summary">
+
+                <h3 id="subtotal">
+                    Subtotal: Rp 0
+                </h3>
+
+                <h3 id="serviceFee">
+                    Biaya Layanan: Rp 0
+                </h3>
+
+                <h3 id="deliveryFee">
+                    Ongkir: Rp 0
+                </h3>
+
+                <h2 id="finalTotal">
+                    Total: Rp 0
+                </h2>
+
+            </div>
+
+        </section>
+
+        
+        <section id="checkout">
+
+            <h2>Checkout</h2>
+
+            <form id="checkoutForm">
+
+                <label for="name">
+                    Nama Lengkap
+                </label>
+
+                <input
+                    type="text"
+                    id="name"
+                    placeholder="Masukkan nama">
+
+                <label for="phone">
+                    Nomor Telepon
+                </label>
+
+                <input
+                    type="text"
+                    id="phone"
+                    placeholder="Masukkan nomor telepon">
+
+                <label for="serviceType">
+                    Jenis Layanan
+                </label>
+
+                <select id="serviceType">
+
+                    <option value="pickup">
+                        Pickup
+                    </option>
+
+                    <option value="delivery">
+                        Delivery
+                    </option>
+
+                    <option value="dinein">
+                        Dine In
+                    </option>
+
+                </select>
+
+                <label for="payment">
+                    Metode Pembayaran
+                </label>
+
+                <select id="payment">
+
+                    <option value="cash">
+                        Cash
+                    </option>
+
+                    <option value="qris">
+                        QRIS
+                    </option>
+
+                </select>
+
+                <label for="address">
+                    Alamat
+                </label>
+
+                <textarea
+                    id="address"
+                    placeholder="Masukkan alamat delivery">
+                </textarea>
+
+                <label for="notes">
+                    Catatan Pesanan
+                </label>
+
+                <textarea
+                    id="notes"
+                    placeholder="Contoh: tanpa bawang">
+                </textarea>
+
+                <button type="submit">
+                    Checkout Sekarang
+                </button>
+
+            </form>
+
+
+            <div id="receipt"></div>
+
+        </section>
+
+    </main>
+
+   
+    <footer>
+
+        <p>
+            © 2026 Beco Burger
+        </p>
+
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
